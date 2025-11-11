@@ -1,7 +1,8 @@
 import { defineConfig } from "vite";
-import React from "@vitejs/plugin-react";
+import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
-export default {
-  base: "/webportfolio.github.io/",
-};
+export default defineConfig({
+  plugins: [react(), tailwindcss()],
+  base: "/deajax.github.io/", // ini biar bisa jalan di localhost dan juga saat build biasa
+});
