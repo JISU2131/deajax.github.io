@@ -33,7 +33,7 @@ function App() {
           <p className="text-base/loose mb-6 opacity-55">Selamat datang di website portfolio saya😁👍</p>
 
           <div className="flex items-center gap-4">
-            <a href="/CV_AjiSuryangga.pdf" download="CV_AjiSuryangga.pdf" className="bg-violet-800 p-4 rounded-2xl hover:bg-violet-600 flex items-center gap-2">
+            <a href="/cvportfolio.pdf" download="CV_AjiSuryangga.pdf" className="bg-violet-800 p-4 rounded-2xl hover:bg-violet-600 flex items-center gap-2">
               Download CV <i className="ri-download-line"></i>
             </a>
             <a href="#proyek" className="bg-zinc-800 p-4 rounded-2xl hover:bg-zinc-600">
